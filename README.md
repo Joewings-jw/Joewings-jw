@@ -36,15 +36,20 @@ Currently deep in system design and the security layer of AI-powered SaaS produc
 
 📊 **Monthly Development Breakdown**
 <!--START_SECTION:waka-->
+**Last 30 days**
 
 ```rust
-From: 30 September 2026 - To: 30 October 2026
-
-TypeScript                                       ████████▓░░░░░░░░░░░░░░░░   34.97 %
-Python                                           █████░░░░░░░░░░░░░░░░░░░░   19.74 %
-Other                                            ████▓░░░░░░░░░░░░░░░░░░░░   18.68 %
+TypeScript  ██████████░░░░░░░░░░░░░░░  40.71 %
+Markdown    ███████░░░░░░░░░░░░░░░░░░  26.10 %
+Other       ██░░░░░░░░░░░░░░░░░░░░░░░   7.04 %
+MDX         ██░░░░░░░░░░░░░░░░░░░░░░░   6.00 %
+Bash        █░░░░░░░░░░░░░░░░░░░░░░░░   5.47 %
+SQL         ░░░░░░░░░░░░░░░░░░░░░░░░░   1.85 %
+PowerShell  ░░░░░░░░░░░░░░░░░░░░░░░░░   1.71 %
+HTML        ░░░░░░░░░░░░░░░░░░░░░░░░░   1.42 %
+Git Config  ░░░░░░░░░░░░░░░░░░░░░░░░░   0.92 %
+CSS         ░░░░░░░░░░░░░░░░░░░░░░░░░   0.70 %
 ```
-
 <!--END_SECTION:waka-->
 
 📧 Reach out: [email](mailto:josephngugi.dev@gmail.com)
