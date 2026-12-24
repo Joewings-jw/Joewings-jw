@@ -39,8 +39,8 @@ Currently deep in system design and the security layer of AI-powered SaaS produc
 **Last 30 days**
 
 ```rust
-TypeScript  ██████████░░░░░░░░░░░░░░░  38.60 %
-Markdown    ████████░░░░░░░░░░░░░░░░░  30.52 %
+TypeScript  ██████████░░░░░░░░░░░░░░░  38.58 %
+Markdown    ████████░░░░░░░░░░░░░░░░░  30.55 %
 Other       ██░░░░░░░░░░░░░░░░░░░░░░░   7.13 %
 Bash        █░░░░░░░░░░░░░░░░░░░░░░░░   5.89 %
 MDX         █░░░░░░░░░░░░░░░░░░░░░░░░   5.19 %
